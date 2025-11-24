@@ -1,0 +1,6 @@
+{
+  "name": "enchanted-nft-realm",
+  "version": "1.0.0",
+  "scripts": { "build": "echo 'ok'", "dev": "echo 'ok'" },
+  "dependencies": {}
+}

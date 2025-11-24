@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Enchanted NFT Realm</title>
+  <style>
+    body { margin: 0; overflow: hidden; font-family: sans-serif; }
+    #dialog {
+      position: absolute; top: 50%; left: 50%;
+      transform: translate(-50%,-50%);
+      background: #fff; padding: 20px; display: none;
+      box-shadow: 0 0 10px rgba(0,0,0,.5);
+    }
+  </style>
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+  <div id="dialog">
+    <h3 id="dName"></h3>
+    <p id="dDesc"></p>
+    <button id="dBtn">Mint (<span id="dPrice"></span> MATIC)</button>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
